@@ -1,4 +1,5 @@
-# Jayaraj A. — 3D Developer Portfolio & Supabase Admin Dashboard
+<<<<<<< HEAD
+# Jayaraj A. —  Portfolio & Supabase Admin Dashboard
 
 Built with pure **HTML5**, **CSS3**, and **Vanilla JavaScript** connected to **Supabase** (Database, Auth, and Storage).
 
@@ -18,3 +19,7 @@ Built with pure **HTML5**, **CSS3**, and **Vanilla JavaScript** connected to **S
 
 - Click the discreet **Admin** button in the top navigation bar (or **System Access** in the footer, or press `Ctrl + Shift + A`).
 - Sign in using your configured **Supabase Auth** admin email and password (authorized via `admin_users` and `is_admin()`).
+=======
+# Personal-portfolio
+Personal portfolio website built with HTML, CSS, JavaScript, and Supabase to showcase my skills, education, certifications, and projects.
+>>>>>>> 0bccee3b3a0e033344c4de5135acef718a69777d
