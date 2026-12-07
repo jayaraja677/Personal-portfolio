@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayaraj A. — Data Analyst | Python Developer | AI Enthusiast</title>
+  <meta
+    name="description"
+    content="Portfolio of Jayaraj A. — Turning raw data into meaningful insights and building intelligent digital experiences."
+  />
+
+  <!-- Typography: Editorial Display + Clean Sans + Precision Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body class="is-loading">
+  <!-- Animated Loading Screen -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__top">
+        <span>Portfolio Init</span>
+        <span id="preloader-percent">00</span>
+      </div>
+      <div class="preloader__brand">JAYARAJ A<span>.</span></div>
+      <div class="preloader__bar-track">
+        <div id="preloader-bar" class="preloader__bar-fill"></div>
+      </div>
+      <div class="preloader__sub">Data Systems / Python / AI Craft</div>
+    </div>
+  </div>
+
+  <!-- Custom Desktop Cursor -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Ambient Animated Gradient & Subtle Grid -->
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--crimson"></div>
+    <div class="ambient-orb ambient-orb--slate"></div>
+    <div class="ambient-grid"></div>
+  </div>
+  <div class="ambient-noise" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header id="site-nav" class="site-nav">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-brand" aria-label="Jayaraj A. Home">
+        <span id="nav-brand-mark" class="nav-brand__mark">JA.</span>
+        <span id="nav-brand-name">Jayaraj A.</span><span class="nav-brand__dot">.</span>
+      </a>
+
+      <nav class="nav-links-wrap" aria-label="Primary Navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#resume" class="nav-link" data-section="resume">Resume</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+        <span id="nav-underline" class="nav-underline" aria-hidden="true"></span>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Discreet Admin Login Access -->
+        <button
+          type="button"
+          class="nav-admin-trigger"
+          data-open-admin
+          title="Admin Console (Ctrl+Shift+A)"
+          aria-label="Open Admin Login"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+          </svg>
+          <span>Admin</span>
+        </button>
+
+        <button
+          type="button"
+          id="nav-burger"
+          class="nav-burger"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <ul class="mobile-drawer__list">
+      <li><a href="#home" class="mobile-drawer__link" data-section="home"><span>00</span>Home</a></li>
+      <li><a href="#about" class="mobile-drawer__link" data-section="about"><span>01</span>About</a></li>
+      <li><a href="#skills" class="mobile-drawer__link" data-section="skills"><span>02</span>Skills</a></li>
+      <li><a href="#projects" class="mobile-drawer__link" data-section="projects"><span>03</span>Projects</a></li>
+      <li><a href="#certificates" class="mobile-drawer__link" data-section="certificates"><span>04</span>Certificates</a></li>
+      <li><a href="#education" class="mobile-drawer__link" data-section="education"><span>05</span>Education</a></li>
+      <li><a href="#resume" class="mobile-drawer__link" data-section="resume"><span>06</span>Resume</a></li>
+      <li><a href="#contact" class="mobile-drawer__link" data-section="contact"><span>07</span>Contact</a></li>
+    </ul>
+    <div class="mobile-drawer__footer">
+      <span style="font-family:var(--font-mono); font-size:0.74rem; color:var(--text-muted);">Jayaraj A. Portfolio</span>
+      <button type="button" class="nav-admin-trigger" data-open-admin>Admin Access</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================================================================
+         B. HERO SECTION
+         ================================================================ -->
+    <section id="home" class="hero">
+      <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
+      <div class="hero__floating-shapes" aria-hidden="true">
+        <div class="float-shard float-shard--1" data-parallax="0.16"></div>
+        <div class="float-shard float-shard--2" data-parallax="-0.12"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <div class="hero__status" data-reveal>
+              <span id="hero-status-dot" class="status-dot"></span>
+              <span id="hero-status-text">Available for Opportunities</span>
+            </div>
+
+            <p class="hero__eyebrow" data-reveal data-reveal-delay="60">Portfolio / 2026 Edition</p>
+            <h1 id="hero-name" class="hero__name" data-reveal data-reveal-delay="110">Jayaraj A.</h1>
+            <p id="hero-headline" class="hero__headline" data-reveal data-reveal-delay="160">
+              Data Analyst | Python Developer | AI Enthusiast
+            </p>
+
+            <div class="hero__focus-line" data-reveal data-reveal-delay="200">
+              <span>Focus //</span>
+              <strong id="hero-focus-text" style="transition: opacity 0.25s ease;">Statistical Modeling &amp; Insight</strong>
+            </div>
+
+            <p id="hero-description" class="hero__description" data-reveal data-reveal-delay="240">
+              Turning raw data into meaningful insights and building intelligent digital experiences.
+            </p>
+
+            <div class="hero__cta-row" data-reveal data-reveal-delay="280">
+              <a href="#projects" class="btn btn--accent" data-magnetic data-magnetic-strength="0.28">
+                View Projects
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M8 7h9v9" />
+                </svg>
+              </a>
+              <button type="button" class="btn btn--ghost" data-open-resume data-magnetic data-magnetic-strength="0.24">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Resume
+              </button>
+            </div>
+
+            <div class="hero__social-row" data-reveal data-reveal-delay="320">
+              <div class="hero__socials">
+                <a
+                  id="hero-github-link"
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-pill"
+                  data-magnetic
+                  data-magnetic-strength="0.22"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  GitHub
+                </a>
+                <a
+                  id="hero-linkedin-link"
+                  href="https://linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-pill"
+                  data-magnetic
+                  data-magnetic-strength="0.22"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                  LinkedIn
+                </a>
+              </div>
+
+              <div id="hero-metrics" class="hero__metrics"></div>
+            </div>
+          </div>
+
+          <div class="hero__visual" data-reveal data-reveal-delay="180" data-parallax="0.08">
+            <div class="profile-frame-3d" data-tilt data-tilt-max="10">
+              <div class="profile-frame-3d__glow"></div>
+              <div class="profile-frame-3d__inner">
+                <img
+                  id="hero-profile-img"
+                  class="profile-frame-3d__img"
+                  src="assets/profile.jpg"
+                  alt="Jayaraj A. portrait"
+                />
+                <div class="profile-frame-3d__badge">
+                  <div>
+                    <div id="hero-badge-title" class="profile-frame-3d__badge-title">Jayaraj A.</div>
+                    <div id="hero-badge-sub" class="profile-frame-3d__badge-sub">India</div>
+                  </div>
+                  <span style="font-family:var(--font-mono); font-size:0.68rem; color:var(--text-muted);">DATA / AI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll-cue" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ================================================================
+         C. ABOUT ME SECTION
+         ================================================================ -->
+    <section id="about" class="section section--bordered">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span id="about-kicker" class="section-kicker">01 / ABOUT</span>
+            <h2 id="about-title" class="section-title">Bridging quantitative rigor with creative engineering.</h2>
+          </div>
+          <p class="section-subtitle">
+            Structured inquiry, clean Python architecture, and clarity-first analytical storytelling.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media" data-reveal>
+            <div class="about-photo-card" data-tilt data-tilt-max="6">
+              <img id="about-photo" src="assets/profile.jpg" alt="Jayaraj A. portrait" loading="lazy" />
+            </div>
+            <div class="about-photo-caption">
+              <span>Profile / Editorial</span>
+              <span id="about-caption-loc">India</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p id="about-lead" class="about-content__lead" data-reveal></p>
+            <div id="about-blocks" class="about-blocks"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         D. SKILLS SECTION
+         ================================================================ -->
+    <section id="skills" class="section section--bordered">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="section-kicker">02 / CAPABILITIES</span>
+            <h2 class="section-title">Technical Stack &amp; Analytical Domains.</h2>
+          </div>
+          <p class="section-subtitle">
+            Organized across core programming, data analytics, and emerging intelligence technologies.
+          </p>
+        </div>
+
+        <div id="skills-tabs" class="skills-tabs" role="tablist" aria-label="Skill Categories"></div>
+        <div id="skills-categories" class="skills-categories"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         E. PROJECTS SECTION
+         ================================================================ -->
+    <section id="projects" class="section section--bordered">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="section-kicker">03 / SELECTED WORK</span>
+            <h2 class="section-title">Projects &amp; Analytical Systems.</h2>
+          </div>
+          <p class="section-subtitle">
+            Interactive case studies blending statistical rigor, Python automation, and modern design.
+          </p>
+        </div>
+
+        <div class="projects-toolbar" data-reveal>
+          <div id="projects-filters" style="display:flex; flex-wrap:wrap; gap:0.55rem;"></div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         F. CERTIFICATES SECTION
+         ================================================================ -->
+    <section id="certificates" class="section section--bordered">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="section-kicker">04 / CREDENTIALS</span>
+            <h2 class="section-title">Certificates &amp; Specializations.</h2>
+          </div>
+          <p class="section-subtitle">
+            Verified technical milestones across analytics, Python, AI, and security.
+          </p>
+        </div>
+
+        <div id="certificates-grid" class="certificates-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         G. EDUCATION SECTION
+         ================================================================ -->
+    <section id="education" class="section section--bordered">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="section-kicker">05 / ACADEMIC PATH</span>
+            <h2 class="section-title">Education &amp; Foundation.</h2>
+          </div>
+          <p class="section-subtitle">
+            Formal coursework and quantitative training shaping my engineering mindset.
+          </p>
+        </div>
+
+        <div id="education-timeline" class="education-timeline"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         H. RESUME SECTION
+         ================================================================ -->
+    <section id="resume" class="section section--bordered">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="section-kicker">06 / CURRICULUM VITAE</span>
+            <h2 class="section-title">Resume &amp; Highlights.</h2>
+          </div>
+        </div>
+
+        <div class="resume-panel" data-reveal>
+          <div>
+            <h3 id="resume-headline" class="resume-panel__headline"></h3>
+            <p id="resume-summary" class="resume-panel__summary"></p>
+            <ul id="resume-highlights" class="resume-highlights"></ul>
+          </div>
+
+          <div class="resume-actions-box">
+            <span class="field-label">Document Ready</span>
+            <div id="resume-filename" class="resume-actions-box__file">Jayaraj_A_Resume.pdf</div>
+            <button type="button" class="btn btn--primary" data-open-resume data-magnetic data-magnetic-strength="0.22">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Preview &amp; Download Resume
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         I. CONTACT SECTION
+         ================================================================ -->
+    <section id="contact" class="section section--bordered">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="section-kicker">07 / CONNECT</span>
+            <h2 class="section-title">Initiate a Conversation.</h2>
+          </div>
+          <p class="section-subtitle">
+            Open to data analytics internships, Python engineering collaborations, and applied AI projects.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div data-reveal>
+            <p style="color:var(--text-secondary); font-size:0.98rem;">
+              Have a dataset that needs clarity, an automation workflow to architect, or an opportunity to discuss? Send a direct inquiry below or connect through my profiles.
+            </p>
+
+            <div class="contact-info-list">
+              <a id="contact-email-link" href="#contact" class="contact-info-item">
+                <div>
+                  <span class="contact-info-item__label">Direct Email</span>
+                  <span id="contact-email-val" class="contact-info-item__value">Not configured yet</span>
+                </div>
+                <span class="text-link">Mail</span>
+              </a>
+
+              <div class="contact-info-item">
+                <div>
+                  <span class="contact-info-item__label">Location</span>
+                  <span id="contact-location-val" class="contact-info-item__value">—</span>
+                </div>
+                <span style="font-family:var(--font-mono); font-size:0.74rem; color:var(--text-muted);">Timezone</span>
+              </div>
+
+              <div class="contact-info-item">
+                <div>
+                  <span class="contact-info-item__label">Social Channels</span>
+                  <span class="contact-info-item__value">GitHub &amp; LinkedIn</span>
+                </div>
+                <div style="display:flex; gap:0.85rem;">
+                  <a id="contact-github-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+                  <a id="contact-linkedin-link" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" data-reveal data-reveal-delay="100">
+            <div class="form-row-2">
+              <div class="field-group">
+                <label class="field-label" for="c-name">Your Name</label>
+                <input id="c-name" name="name" class="field-input" type="text" placeholder="Alex Rivera" required />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="c-email">Email Address</label>
+                <input id="c-email" name="email" class="field-input" type="email" placeholder="alex@company.com" required />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="c-subject">Subject</label>
+              <input id="c-subject" name="subject" class="field-input" type="text" placeholder="Analytics Collaboration / Role Inquiry" required />
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="c-body">Message</label>
+              <textarea id="c-body" name="body" class="field-textarea" placeholder="Share context, timeline, or project details..." required></textarea>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem;">
+              <button type="submit" class="btn btn--accent" data-magnetic data-magnetic-strength="0.24">
+                Send Inquiry
+              </button>
+              <span id="contact-feedback" class="form-feedback" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong id="footer-brand" style="font-family:var(--font-display); font-size:1.05rem;">Jayaraj A.</strong>
+        <p id="footer-tagline">Crafted with precision data architecture and interactive 3D web craft.</p>
+      </div>
+      <div class="footer-right">
+        <span id="footer-copy">Copyright 2026 Jayaraj A.</span>
+        <button type="button" class="footer-admin-link" data-open-admin>System Access</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal="project-modal" aria-label="Close project details">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Resume Preview & Print/PDF Modal -->
+  <div id="resume-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card" style="width:min(860px, 100%);">
+      <button type="button" class="modal-close" data-close-modal="resume-modal" aria-label="Close resume preview">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="resume-modal-actions" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; padding-right:2.5rem;">
+        <div>
+          <span class="section-kicker" style="margin-bottom:0.25rem;">Resume Preview</span>
+          <p style="font-size:0.86rem; color:var(--text-secondary);">Generated live from your portfolio data. Save as PDF via Print.</p>
+        </div>
+        <button type="button" id="btn-print-resume" class="btn btn--accent">Print / Save as PDF</button>
+      </div>
+      <div id="resume-sheet-preview" class="resume-sheet"></div>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div id="admin-login-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card admin-login-card">
+      <button type="button" class="modal-close" data-close-modal="admin-login-modal" aria-label="Close admin login">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="admin-login-head">
+        <span class="section-kicker" style="margin-bottom:0.4rem;">Restricted Workspace</span>
+        <h2>Admin Authentication</h2>
+        <p>Sign in to edit portfolio content, skills, projects, and messages.</p>
+      </div>
+
+      <form id="admin-login-form" style="display:grid; gap:1rem;">
+        <div class="field-group">
+          <label class="field-label" for="admin-login-user">Admin Email</label>
+          <input id="admin-login-user" class="field-input" type="email" autocomplete="email" placeholder="admin@example.com" required />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="admin-login-pass">Password</label>
+          <input id="admin-login-pass" class="field-input" type="password" autocomplete="current-password" required />
+        </div>
+        <div id="admin-login-error" class="form-feedback is-error" aria-live="polite"></div>
+        <button type="submit" id="admin-login-submit" class="btn btn--accent" style="width:100%;">Unlock Admin Dashboard</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard Workspace Overlay -->
+  <div id="admin-overlay" class="admin-overlay" aria-hidden="true">
+    <div class="admin-topbar">
+      <div class="admin-topbar__left">
+        <span class="admin-badge">CMS Active</span>
+        <span class="admin-topbar__title">Jayaraj A. — Portfolio Admin</span>
+      </div>
+      <div class="admin-topbar__actions">
+        <button type="button" id="admin-close-btn" class="admin-btn-sm">View Live Site</button>
+        <button type="button" id="admin-logout-btn" class="admin-btn-sm admin-btn-sm--danger">Lock &amp; Logout</button>
+      </div>
+    </div>
+
+    <div class="admin-shell">
+      <aside class="admin-sidebar" aria-label="Admin Sections">
+        <button type="button" class="admin-nav-btn is-active" data-admin-tab="overview">Overview</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="hero">Hero &amp; Profile</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="about">About Me</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="skills">Skills <span id="admin-count-skills" class="admin-nav-count">0</span></button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="projects">Projects <span id="admin-count-projects" class="admin-nav-count">0</span></button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="certificates">Certificates <span id="admin-count-certificates" class="admin-nav-count">0</span></button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="education">Education <span id="admin-count-education" class="admin-nav-count">0</span></button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="resume">Resume</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="messages">Messages <span id="admin-count-messages" class="admin-nav-count">0</span></button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="security">Security</button>
+      </aside>
+
+      <div id="admin-main-content" class="admin-main"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  
+<!-- Supabase Library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Supabase Configuration -->
+<script src="js/supabase.js"></script>
+
+<!-- Existing JavaScript Files -->
+<script src="js/data.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/render.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
